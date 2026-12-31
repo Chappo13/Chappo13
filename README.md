@@ -1,7 +1,14 @@
 # Sergei Veksler
-**Applied AI Engineer · Haifa, Israel · Open to full-time roles**
 
-I build AI assistants and automate work that spans several tools. My favorite part is deciding which decisions a model can make and which ones need code or a human.
+AI Specialist · Applied AI Engineer · AI Automation
+
+Haifa, Israel · Open to remote opportunities
+
+I build AI assistants, automate business processes and develop practical AI-powered products.
+
+My work combines n8n, LLM APIs, MCP, Telegram bots and AI-assisted development with Claude Code and Codex.
+
+I focus on business logic, integrations, reliability and testing, including deciding when a model should act and when a human should take over.
 
 [Portfolio](https://srazu.dev/sergei/?lang=en) · [LinkedIn](https://www.linkedin.com/in/sergei-chaplygin-03755b343/) · [OwnAgent](https://ownagent.dev/)
 
